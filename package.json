@@ -1,0 +1,8 @@
+{
+  "name": "professional-cv-builder",
+  "version": "1.0.0",
+  "description": "A simple web app for building an ATS-friendly CV and exporting an editable Word document.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
+  "dependencies": { "docx": "^9.5.1", "express": "^5.1.0" }
+}
